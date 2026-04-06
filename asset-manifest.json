@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/mini-project-10-live-weather-application/static/css/main.c306843b.css",
+    "main.js": "/mini-project-10-live-weather-application/static/js/main.bd7f3a71.js",
+    "static/js/453.31ef4558.chunk.js": "/mini-project-10-live-weather-application/static/js/453.31ef4558.chunk.js",
+    "index.html": "/mini-project-10-live-weather-application/index.html",
+    "main.c306843b.css.map": "/mini-project-10-live-weather-application/static/css/main.c306843b.css.map",
+    "main.bd7f3a71.js.map": "/mini-project-10-live-weather-application/static/js/main.bd7f3a71.js.map",
+    "453.31ef4558.chunk.js.map": "/mini-project-10-live-weather-application/static/js/453.31ef4558.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c306843b.css",
+    "static/js/main.bd7f3a71.js"
+  ]
+}
